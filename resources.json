@@ -1,0 +1,18 @@
+[
+  {
+    "name": "docs.strapi.io",
+    "url": "https://docs.strapi.io/"
+  },
+  {
+    "name": "strapi/strapi",
+    "url": "https://github.com/strapi/strapi"
+  },
+  {
+    "name": "market.strapi.io",
+    "url": "https://market.strapi.io/"
+  },
+  {
+    "name": "strapi.io/integrations",
+    "url": "https://strapi.io/integrations"
+  }
+]
